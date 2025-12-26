@@ -4,27 +4,27 @@ const comparisons = [
   {
     feature: "Price search",
     others: "One-time search",
-    skyprice: "Continuous intelligence",
+    fareping: "Continuous intelligence",
   },
   {
     feature: "Date flexibility",
     others: "Fixed dates only",
-    skyprice: "Flexible date ranges",
+    fareping: "Flexible date ranges",
   },
   {
     feature: "User effort",
     others: "Manual daily checks",
-    skyprice: "Fully automated",
+    fareping: "Fully automated",
   },
   {
     feature: "Price alerts",
     others: "Basic or none",
-    skyprice: "Smart budget-based alerts",
+    fareping: "Smart budget-based alerts",
   },
   {
     feature: "Best day to fly",
     others: "Shows today's prices",
-    skyprice: "Finds cheapest day",
+    fareping: "Finds cheapest day",
   },
 ];
 
@@ -34,13 +34,13 @@ const ComparisonSection = () => {
       <div className="container">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-            Why SkyPrice
+            Why FarePing
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             Built different. Built smarter.
           </h2>
           <p className="text-lg text-muted-foreground">
-            See how SkyPrice compares to traditional flight search tools.
+            See how FarePing compares to traditional flight search tools.
           </p>
         </div>
 
@@ -54,7 +54,7 @@ const ComparisonSection = () => {
                 Other Tools
               </div>
               <div className="p-4 font-medium text-primary text-center border-l border-border bg-primary/5">
-                SkyPrice
+                FarePing
               </div>
             </div>
 
@@ -73,7 +73,7 @@ const ComparisonSection = () => {
                 </div>
                 <div className="p-4 text-center text-foreground border-l border-border bg-primary/5 flex items-center justify-center gap-2">
                   <Check className="w-4 h-4 text-green-500" />
-                  {row.skyprice}
+                  {row.fareping}
                 </div>
               </div>
             ))}
@@ -92,7 +92,7 @@ const ComparisonSection = () => {
                 </div>
                 <div className="flex items-center gap-2 text-sm text-foreground bg-primary/5 p-2 rounded-lg">
                   <Check className="w-4 h-4 text-green-500 shrink-0" />
-                  <span>SkyPrice: {row.skyprice}</span>
+                  <span>FarePing: {row.fareping}</span>
                 </div>
               </div>
             </div>

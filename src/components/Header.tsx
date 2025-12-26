@@ -11,7 +11,7 @@ const Header = () => {
             <Plane className="w-5 h-5 text-primary-foreground" />
           </div>
           <span className="text-xl font-bold text-foreground">
-            Sky<span className="text-primary">Price</span>
+            Fare<span className="text-primary">Ping</span>
           </span>
         </a>
 
@@ -24,7 +24,7 @@ const Header = () => {
             Features
           </a>
           <a href="#comparison" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            Why SkyPrice
+            Why FarePing
           </a>
         </nav>
 

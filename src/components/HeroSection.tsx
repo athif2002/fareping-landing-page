@@ -26,7 +26,7 @@ const HeroSection = () => {
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground max-w-xl mx-auto lg:mx-0 mb-8 animate-slide-up stagger-2">
-              SkyPrice finds the cheapest dates to fly and alerts you when prices drop. 
+              FarePing finds the cheapest dates to fly and alerts you when prices drop. 
               Save hundreds without refreshing flight sites daily.
             </p>
 
