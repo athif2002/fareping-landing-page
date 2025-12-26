@@ -45,7 +45,7 @@ const PricingSection = () => {
           {plans.map((plan) => (
             <div
               key={plan.name}
-              className={`relative bg-card rounded-2xl p-8 border transition-all duration-300 hover:shadow-xl ${
+              className={`relative bg-card rounded-2xl p-8 border transition-all duration-300 hover:shadow-xl flex flex-col ${
                 plan.popular
                   ? "border-primary shadow-lg scale-105 md:scale-110"
                   : "border-border hover:border-primary/50"
@@ -67,7 +67,7 @@ const PricingSection = () => {
                 </div>
               </div>
 
-              <ul className="space-y-4 mb-8">
+              <ul className="space-y-4 mb-8 flex-grow">
                 {plan.features.map((feature) => (
                   <li key={feature} className="flex items-start gap-3">
                     <div className="w-5 h-5 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
