@@ -51,9 +51,9 @@ const PricingSection = () => {
               onClick={() => setSelectedPlan(plan.name)}
               className={`relative bg-card rounded-2xl p-8 border transition-all duration-300 hover:shadow-xl flex flex-col cursor-pointer ${
                 selectedPlan === plan.name
-                  ? "border-primary ring-2 ring-primary/50 shadow-lg"
+                  ? "border-primary ring-2 ring-primary/50 shadow-xl scale-105 md:scale-110 z-10"
                   : plan.popular
-                  ? "border-primary shadow-lg scale-105 md:scale-110"
+                  ? "border-primary shadow-lg"
                   : "border-border hover:border-primary/50"
               }`}
             >
