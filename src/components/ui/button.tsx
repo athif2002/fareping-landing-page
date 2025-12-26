@@ -15,7 +15,7 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        // Custom SkyPrice variants
+        // Custom FarePing variants
         hero: "gradient-accent text-accent-foreground shadow-accent hover:shadow-lg hover:scale-[1.02] active:scale-[0.98]",
         "hero-outline": "border-2 border-primary/20 bg-card/80 backdrop-blur-sm text-foreground hover:border-primary hover:bg-card shadow-sm hover:shadow-md",
         cta: "gradient-sky text-primary-foreground shadow-glow hover:shadow-lg hover:scale-[1.02] active:scale-[0.98]",

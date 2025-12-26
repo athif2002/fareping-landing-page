@@ -11,7 +11,7 @@ const steps = [
     number: "02",
     icon: LineChart,
     title: "We scan prices intelligently",
-    description: "SkyPrice monitors prices across airlines daily, finding patterns and the cheapest dates to fly.",
+    description: "FarePing monitors prices across airlines daily, finding patterns and the cheapest dates to fly.",
   },
   {
     number: "03",

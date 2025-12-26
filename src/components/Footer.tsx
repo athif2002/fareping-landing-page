@@ -11,7 +11,7 @@ const Footer = () => {
               <Plane className="w-4 h-4 text-primary-foreground" />
             </div>
             <span className="text-lg font-bold text-foreground">
-              Sky<span className="text-primary">Price</span>
+              Fare<span className="text-primary">Ping</span>
             </span>
           </a>
 
@@ -33,7 +33,7 @@ const Footer = () => {
 
           {/* Copyright */}
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} SkyPrice. All rights reserved.
+            © {new Date().getFullYear()} FarePing. All rights reserved.
           </p>
         </div>
       </div>

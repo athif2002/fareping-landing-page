@@ -14,7 +14,7 @@ const trustPoints = [
   {
     icon: Heart,
     title: "We track, you relax",
-    description: "Set up once, and let SkyPrice do the heavy lifting.",
+    description: "Set up once, and let FarePing do the heavy lifting.",
   },
 ];
 
