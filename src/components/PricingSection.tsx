@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -26,6 +27,8 @@ const plans = [
 ];
 
 const PricingSection = () => {
+  const [selectedPlan, setSelectedPlan] = useState<string | null>(null);
+
   return (
     <section id="pricing" className="py-20 md:py-28 bg-muted/30">
       <div className="container mx-auto px-4 sm:px-6">
@@ -45,8 +48,11 @@ const PricingSection = () => {
           {plans.map((plan) => (
             <div
               key={plan.name}
-              className={`relative bg-card rounded-2xl p-8 border transition-all duration-300 hover:shadow-xl flex flex-col ${
-                plan.popular
+              onClick={() => setSelectedPlan(plan.name)}
+              className={`relative bg-card rounded-2xl p-8 border transition-all duration-300 hover:shadow-xl flex flex-col cursor-pointer ${
+                selectedPlan === plan.name
+                  ? "border-primary ring-2 ring-primary/50 shadow-lg"
+                  : plan.popular
                   ? "border-primary shadow-lg scale-105 md:scale-110"
                   : "border-border hover:border-primary/50"
               }`}
